@@ -66,3 +66,4 @@ Yes. Enable the loop player alongside the ensemble layer and balance both with t
 Heavyocity and Scoring Trailer Percussion are trademarks of Heavyocity Media, Inc. Windows is a trademark of Microsoft Corporation. This page is an independent quick-start guide and is not affiliated with or endorsed by either company.
 
 <!-- m:cd1d5859c4 -->
+
